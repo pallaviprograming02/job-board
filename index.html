@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Board Ideas Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Job Board Ideas Explorer</h1>
+            <p>Discover 50+ niche job board ideas with complete feature lists, DB schemas & MVP roadmaps</p>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Job Board Ideas</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10</div>
+                <div class="stat-label">Categories</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5</div>
+                <div class="stat-label">Difficulty Levels</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Monetizable</div>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Search job board ideas..." />
+        </div>
+
+        <div class="category-tabs">
+            <button class="tab-btn active" data-filter="all">All Ideas</button>
+            <button class="tab-btn" data-filter="general">General</button>
+            <button class="tab-btn" data-filter="tech">Tech & IT</button>
+            <button class="tab-btn" data-filter="education">Education</button>
+            <button class="tab-btn" data-filter="niche">Niche & High-Value</button>
+            <button class="tab-btn" data-filter="industry">Industry-Specific</button>
+            <button class="tab-btn" data-filter="india">India-Specific</button>
+            <button class="tab-btn" data-filter="unique">Unique & Creative</button>
+        </div>
+
+        <div class="ideas-grid" id="ideasGrid"></div>
+
+        <div class="no-results" id="noResults" style="display: none;">
+            No ideas found. Try a different search! 🔍
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
